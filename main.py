@@ -239,10 +239,6 @@ async def send_control_panel(room):
 async def on_ready():
     print(f'✅ Бот {bot.user.name} успешно запущен!')
     print(f'🔗 ID бота: {bot.user.id}')
-    await bot.change_presence(activity=discord.Activity(
-        type=discord.ActivityType.watching,
-        name="🎮 создание персональных комнат"
-    ))
 
 
 @bot.event
